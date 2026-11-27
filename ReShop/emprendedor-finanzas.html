@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanzas · ReShop</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+
+    <header id="header" class="header"></header>
+
+    <main class="pagina">
+    
+        <div class="pagina-encabezado">
+            <div>
+                <h1>Estadísticas y finanzas</h1>
+                <p>Calculadas con tus pedidos entregados y tus transacciones.</p>
+            </div>
+            
+        </div>
+        <nav class="subnav" id="subnav" aria-label="Panel del emprendedor"></nav>
+        <div class="kpis" id="indicadores"></div>
+        <div class="rejilla-2 espacio-arriba">
+            <section class="panel">
+                <h2>Solicitar retiro (demostrativo)</h2>
+                <form class="formulario" id="form-retiro" novalidate>
+                    <div class="error-general" data-error="general" role="alert"></div>
+    
+            <div class="campo">
+                <label for="monto">Monto a retirar ($)</label>
+                <input type="number" id="monto" name="monto" min="0.01" step="0.01" required>
+                <span class="ayuda"><span id="saldo-ayuda"></span></span>
+                <span class="error-campo" data-error="monto"></span>
+            </div>
+    
+            <div class="campo">
+                <label for="cuenta">Cuenta de destino</label>
+                <input type="text" id="cuenta" name="cuenta" placeholder="Ej. Banco Agrícola ••• 1234" required>
+                
+                <span class="error-campo" data-error="cuenta"></span>
+            </div>
+                    <button type="submit" class="boton">Solicitar retiro</button>
+                    <p class="aviso-demo">No se transfiere dinero real: el retiro solo se registra en tu historial.</p>
+                </form>
+            </section>
+            <section class="panel"><h2>Productos más vendidos</h2><div id="populares"></div></section>
+        </div>
+        <section class="panel espacio-arriba">
+            <h2>Historial de transacciones</h2>
+            <div class="tabla-contenedor" id="transacciones"></div>
+        </section>
+        <section class="panel espacio-arriba"><h2>Inventario bajo</h2><div id="bajo"></div></section>
+    </main>
+
+    <footer id="footer" class="footer"></footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/paginas/emprendedor-finanzas.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi panel · ReShop</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+
+    <header id="header" class="header"></header>
+
+    <main class="pagina">
+        <div id="encabezado"></div>
+        <nav class="subnav" id="subnav" aria-label="Panel del emprendedor"></nav>
+        <div class="kpis" id="indicadores"></div>
+        <div class="rejilla-2 espacio-arriba">
+            <section class="panel"><h2>Productos populares</h2><div id="populares"></div></section>
+            <section class="panel"><h2>Inventario bajo</h2><div id="bajo"></div></section>
+        </div>
+        <section class="panel espacio-arriba"><h2>Reservas recientes</h2><div id="recientes"></div></section>
+    </main>
+
+    <footer id="footer" class="footer"></footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/paginas/emprendedor-panel.js"></script>
+
+</body>
+
+</html>

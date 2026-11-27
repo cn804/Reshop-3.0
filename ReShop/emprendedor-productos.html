@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis productos · ReShop</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+
+    <header id="header" class="header"></header>
+
+    <main class="pagina">
+    
+        <div class="pagina-encabezado">
+            <div>
+                <h1>Mis productos</h1>
+                <p>Administra tu catálogo e inventario.</p>
+            </div>
+            <a href="emprendedor-producto-form.html" class="boton">+ Nuevo producto</a>
+        </div>
+        <nav class="subnav" id="subnav" aria-label="Panel del emprendedor"></nav>
+        <div class="filtros">
+            <label class="selector">Mostrar
+                <select id="filtro-estado">
+                    <option value="todos">Todos</option>
+                    <option value="activos">Activos (publicados)</option>
+                    <option value="inactivos">Inactivos</option>
+                </select>
+            </label>
+            <span class="texto-gris" id="conteo"></span>
+        </div>
+        <section class="panel" id="lista"></section>
+    </main>
+
+    <footer id="footer" class="footer"></footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/paginas/emprendedor-productos.js"></script>
+
+</body>
+
+</html>

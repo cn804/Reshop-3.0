@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas recibidas · ReShop</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+
+    <header id="header" class="header"></header>
+
+    <main class="pagina">
+    
+        <div class="pagina-encabezado">
+            <div>
+                <h1>Reservas recibidas</h1>
+                <p>Acepta, rechaza y confirma la entrega de tus reservas.</p>
+            </div>
+            
+        </div>
+        <nav class="subnav" id="subnav" aria-label="Panel del emprendedor"></nav>
+        <div class="filtros">
+            <label class="selector">Estado
+                <select id="filtro-estado"></select>
+            </label>
+        </div>
+        <div class="pedidos-lista" id="pedidos"></div>
+    </main>
+
+    <footer id="footer" class="footer"></footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/paginas/emprendedor-pedidos.js"></script>
+
+</body>
+
+</html>

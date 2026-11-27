@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión · ReShop</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+
+    <header id="header" class="header"></header>
+
+    <main class="pagina">
+        <div class="auth panel">
+            <h1>Iniciar sesión</h1>
+            <p class="texto-gris bloque">Accede como cliente o como emprendedor.</p>
+            <form class="formulario" id="form-login" novalidate>
+                <div class="error-general" data-error="general" role="alert"></div>
+    
+            <div class="campo">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                
+                <span class="error-campo" data-error="email"></span>
+            </div>
+    
+            <div class="campo">
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" name="password" autocomplete="current-password" required>
+                
+                <span class="error-campo" data-error="password"></span>
+            </div>
+                <button type="submit" class="boton boton-bloque">Entrar</button>
+            </form>
+            <p class="auth-pie">
+                ¿No tienes cuenta? <a href="registro.html" id="ir-registro">Regístrate</a><br>
+                <a href="explorar.html">Continuar como invitado</a>
+            </p>
+            <p class="aviso-demo">Prototipo: la autenticación es demostrativa y los datos solo se guardan en este navegador. No uses contraseñas reales.</p>
+        </div>
+    </main>
+
+    <footer id="footer" class="footer"></footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/paginas/login.js"></script>
+
+</body>
+
+</html>
